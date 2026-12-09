@@ -301,5 +301,9 @@
   {
     "url": "https://github.com/caesarakalaeii/allchat-streamcontroller",
     "hash": "7e5e37d4ba8438839e09a70e2f4f1394490ea756"
+  },
+  {
+    "url": "https://github.com/tinkertornado/claude-usage-meter-streamcontroller",
+    "hash": "08111a406f44158c35fedd87fe3a21a9fca7c7cf"
   }
 ]
