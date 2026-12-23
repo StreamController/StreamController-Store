@@ -304,6 +304,9 @@
   },
   {
     "url": "https://github.com/Davilka/streamcontroller-lolka-x",
-    "hash": "08167666621b9464c114d61a74cca1f825ae4318"
+    "hash": "204b002f8bebaa1ceb5258c66875fdcb244d3fe1",
+    "commits": {
+      "1.5.0-beta.16": "204b002f8bebaa1ceb5258c66875fdcb244d3fe1"
+    }
   }
 ]
