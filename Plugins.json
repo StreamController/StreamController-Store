@@ -301,5 +301,12 @@
   {
     "url": "https://github.com/caesarakalaeii/allchat-streamcontroller",
     "hash": "7e5e37d4ba8438839e09a70e2f4f1394490ea756"
+  },
+  {
+    "url": "https://github.com/Davilka/streamcontroller-lolka-x",
+    "hash": "d14e28963560bab430a0b9c04765ff1bbfb67a59",
+    "commits": {
+      "1.5.0-beta.16": "d14e28963560bab430a0b9c04765ff1bbfb67a59"
+    }
   }
 ]
