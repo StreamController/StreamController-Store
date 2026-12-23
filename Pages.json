@@ -7,5 +7,14 @@
                    "commit": "8cc5002d62829d68a5e7a49193a95abb0b488a6b"
                }
            ]
-       }
-   ]
+       },
+    {
+        "url": "https://github.com/Davilka/streamcontroller-lolka-x",
+        "pages": [
+            {
+                "path": "store-pages/lolka-x-deck.scpage",
+                "commit": "d14e28963560bab430a0b9c04765ff1bbfb67a59"
+            }
+        ]
+    }
+]
